@@ -1,16 +1,42 @@
-# Hi, I'm Andrei
+# Small open source tools for admins and developers
 
-Software engineer in Serbia: about twenty years in IT, the last five on .NET.
+I am Andrei, a software engineer in Serbia. I build these tools and publish them under [ArdanOne](https://github.com/ArdanOne). I was a system administrator for 13 years. Since 2022 I have been a .NET developer, working on data migrations and system integrations.
 
-**What I know best:** data migrations, system integrations (REST, Salesforce), keeping legacy .NET applications alive.
+**If one of the tools almost fits your case, I can extend it or integrate it into your infrastructure.**
 
-**Daily tools:** C#, SQL Server, Azure
+[Message me on LinkedIn](https://www.linkedin.com/in/andreigusinskii/) and tell me which tool and what you need.
 
-**Open source:** my public projects live under [ArdanOne](https://github.com/ArdanOne).
+<details>
+<summary>По-русски</summary>
 
-- [Gmail Trash Cleaner](https://github.com/ArdanOne/GmailTrashCleaner): a desktop app that empties a Gmail Trash with millions of messages
-- [CheckEmails](https://github.com/ArdanOne/CheckEmails): a command-line tool for bulk email validation
+**Небольшие инструменты с открытым кодом для админов и разработчиков**
 
-I take custom orders to extend these projects and integrate them into your infrastructure: [message me on LinkedIn](https://www.linkedin.com/in/andreigusinskii/).
+Я Андрей, разработчик из Сербии. Делаю эти инструменты и выкладываю их в [ArdanOne](https://github.com/ArdanOne). С 2022 года пишу на .NET, занимаюсь миграциями данных и интеграциями систем. До этого 13 лет работал системным администратором.
 
-**Writing:** [ideveloper.biz](https://ideveloper.biz), on .NET and architecture
+**Если какой-то инструмент вам почти подходит, могу доработать его или встроить в вашу инфраструктуру.**
+
+[Напишите мне в LinkedIn](https://www.linkedin.com/in/andreigusinskii/), какой инструмент и что нужно. Писать можно по-русски.
+
+**Что можно заказать**
+
+- **Доработку.** Недостающую функцию, другой формат данных, свои правила.
+- **Интеграцию.** Инструмент будет работать в вашем CI, на ваших серверах или рядом с внутренними системами.
+
+**Инструменты**
+
+У каждого инструмента одна задача и README, где написано, что он делает и как его запустить. Все они закреплены ниже. Описание на русском есть у [Gmail Trash Cleaner](https://github.com/ArdanOne/GmailTrashCleaner/blob/main/README.ru.md), [NugetPublisherService](https://github.com/ArdanOne/NugetPublisherService/blob/main/Readme.ru.md) и [CheckEmails](https://github.com/ArdanOne/CheckEmails#русский). Блог на русском — [ideveloper.biz/ru](https://ideveloper.biz/ru).
+
+Если LinkedIn не даёт написать, отправьте приглашение в контакты — я его приму.
+
+</details>
+
+## What you can order
+
+- **An extension.** A missing feature, another data format, your own rules.
+- **An integration.** The tool running in your CI, on your servers or with your internal systems.
+
+## The tools
+
+Each tool does one job and has a README that says what it does and how to run it. All of them are pinned below.
+
+[Message me on LinkedIn](https://www.linkedin.com/in/andreigusinskii/). If LinkedIn does not let you write, send a connection request. I will accept it.
