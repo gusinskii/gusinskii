@@ -6,7 +6,7 @@ Software engineer in Serbia: about twenty years in IT, the last five on .NET.
 
 **Daily tools:** C#, SQL Server, Azure
 
-**Open source**
+**Open source:** my public projects live under [ArdanOne](https://github.com/ArdanOne).
 
 - [Gmail Trash Cleaner](https://github.com/ArdanOne/GmailTrashCleaner): a desktop app that empties a Gmail Trash with millions of messages
 - [CheckEmails](https://github.com/ArdanOne/CheckEmails): a command-line tool for bulk email validation
